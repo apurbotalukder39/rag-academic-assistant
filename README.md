@@ -1,6 +1,6 @@
 # 📚 Intelligent Academic Assistant — Document-Based Question Answering with RAG
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/YOUR_REPO/blob/main/notebooks/IE624_RAG_Academic_Assistant.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/apurbotalukder39/rag-academic-assistant/blob/main/notebooks/IE624_RAG_Academic_Assistant.ipynb)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
@@ -147,8 +147,8 @@ Answer:
 
 ### Option B: run locally
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
+git clone https://github.com/apurbotalukder39/rag-academic-assistant.git
+cd rag-academic-assistant
 pip install -r requirements.txt
 
 python app.py --pdf path/to/your.pdf            # web app at http://127.0.0.1:7860
